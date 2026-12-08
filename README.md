@@ -1,2 +1,2 @@
 # Fifa world cup winner Predictor
-
+Here the world cup winner is predicted ,,which was between Argentina and Spain,,,so those data is filterd to choose only these two teams,,,the Datasheets are provided which are used in this project and for information to make this project AI is used to solve many problems and for better understanding comment is reserved so that any viewer can understand what is happening in my code,,,and here is the video of my project in my Facebook account "https://www.facebook.com/reel/1456667452968172"
